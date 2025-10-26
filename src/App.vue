@@ -1,11 +1,9 @@
 <script setup >
-import LoginPage from './views/LoginPage.vue';
-
-
+import OtpLoginPage from './views/OtpLoginPage.vue';
 </script>
 
 <template>
-  <LoginPage />
+  <OtpLoginPage />
 </template>
 
 <style scoped>

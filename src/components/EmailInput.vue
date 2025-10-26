@@ -7,7 +7,7 @@
       type="email"
       :placeholder="placeholder"
       class=" w-[328px] sm:w-[369px] h-[40px] border-b-[1.5px]  border-[#E7EBFF] 
-             bg-transparent px-3 text-sm  focus:outline-none focus:ring-0 focus:border-[#E7EBFF]"
+             bg-transparent  text-sm  focus:outline-none focus:ring-0 focus:border-[#E7EBFF]"
     />
   </div>
 </template>
