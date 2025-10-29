@@ -2,12 +2,10 @@
 import { ref } from 'vue';
 import ForgotPasswordForm from '../components/ForgotPasswordForm.vue';
 
-// --- STATE MANAGEMENT ---
 const email = ref('');
 const isLoading = ref(false);
-const message = ref(''); // To display success or error messages
+const message = ref(''); 
 
-// --- LOGIC ---
 const handleFormSubmission = async () => {
   if (isLoading.value) return;
 
@@ -38,16 +36,22 @@ const handleFormSubmission = async () => {
       </p>
     </div>
 
-    <div class="w-full min-h-screen max-w-md">
+    <div class="w-full min-h-screen ">
       <ForgotPasswordForm
         v-model:email="email"           :isLoading="isLoading"         @submitForm="handleFormSubmission" />
-    </div>
+    
+        <!-- <ForgotPasswordForm
+  v-model:email="email"
+  :isLoading="isLoading"
+  @submitForm="handleFormSubmission" 
+
+/> -->
+    
+      </div>
 
   </div>
 </template>
 
 <style scoped>
-/* Scoped styles for the page wrapper */
 </style>
 
-<!-- ************************************************************************************************************** -->
